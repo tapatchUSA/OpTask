@@ -2,7 +2,7 @@
 <h1 align="center">OpTask</h1>
 <p align="center"><b>The task manager that shows what actually costs you.</b></p>
 <p align="center">Task Manager & PC Optimizer · Windows 10/11 · x64 · ~5 MB · Free for personal use</p>
-<p align="center"><a href="https://github.com/tapatchUSA/OpTask/releases/latest"><b>⬇ Download OpTask 1.0.5</b></a> &nbsp;·&nbsp; <a href="https://tapatch.com/tools/optask/">tapatch.com/tools/optask</a></p>
+<p align="center"><a href="https://github.com/tapatchUSA/OpTask/releases/latest"><b>⬇ Download OpTask 1.0.6</b></a> &nbsp;·&nbsp; <a href="https://tapatch.com/tools/optask/">tapatch.com/tools/optask</a></p>
 
 <p align="center">
 <img src="screenshots/optask-v1.0.0-processes.png" alt="OpTask v1.0.0 — Processes"><br>
@@ -48,17 +48,15 @@ TAPATCH, VOID, NEON, EMBER, ARCTIC presets plus a full custom colour editor. Clo
 
 - Windows 10/11 only. GPU temperature requires an NVIDIA card (via NVML); utilisation and VRAM work on every vendor. Viewing Defender exclusions and ending elevated processes require running OpTask as administrator.
 
-## What's new in 1.0.5
+## What's new in 1.0.6
 
-- Background pictures and GIFs: add as many as you like in Settings, tick the ones to show (or Select all), and the ticked ones take turns
-- Sliders set how strong the picture is and how see-through the panels are; turn it off any time
-- The installer's license text matches the current Terms, and THIRD-PARTY-NOTICES.txt lists the open-source parts it uses
+- The English text now uses American spelling everywhere
 
 Release notes for every version are on the [Releases](https://github.com/tapatchUSA/OpTask/releases) page and in [release-notes/](release-notes/).
 
 ## Install
 
-1. Download **OpTask-Setup-1.0.5.exe** from the [latest release](https://github.com/tapatchUSA/OpTask/releases/latest) or from [tapatch.com](https://tapatch.com/tools/optask/).
+1. Download **OpTask-Setup-1.0.6.exe** from the [latest release](https://github.com/tapatchUSA/OpTask/releases/latest) or from [tapatch.com](https://tapatch.com/tools/optask/).
 2. Run it. The installer and the app come in 10 languages.
 3. Accept the Terms of Service on first launch.
 
@@ -75,6 +73,7 @@ scoop install tapatch/optask
 
 | Version | Released | Installer | VirusTotal | SHA-256 |
 |---|---|---|---|---|
+| [1.0.6](https://github.com/tapatchUSA/OpTask/releases/tag/v1.0.6) | 2026-11-07 | [OpTask-Setup-1.0.6.exe](https://github.com/tapatchUSA/OpTask/releases/download/v1.0.6/OpTask-Setup-1.0.6.exe) | [1 / 71](https://www.virustotal.com/gui/file/f73e315c93e012c6c615c22edd50df4831739a06c6ac96965f72ab92a518d0c1/detection) | `f73e315c93e012c6…` |
 | [1.0.5](https://github.com/tapatchUSA/OpTask/releases/tag/v1.0.5) | 2026-11-05 | [OpTask-Setup-1.0.5.exe](https://github.com/tapatchUSA/OpTask/releases/download/v1.0.5/OpTask-Setup-1.0.5.exe) | [1 / 71](https://www.virustotal.com/gui/file/f183be630c5f6be14b6687e836cb2c3523875b40c4e6c0d543ac71952cf18773/detection) | `f183be630c5f6be1…` |
 | [1.0.4](https://github.com/tapatchUSA/OpTask/releases/tag/v1.0.4) | 2026-10-18 | [OpTask-Setup-1.0.4.exe](https://github.com/tapatchUSA/OpTask/releases/download/v1.0.4/OpTask-Setup-1.0.4.exe) | [0 / 70](https://www.virustotal.com/gui/file/bf67527b4e8a8564e24e07928210c1e9379766bf1688a0b495bc935258bf7e79/detection) | `bf67527b4e8a8564…` |
 | [1.0.3](https://github.com/tapatchUSA/OpTask/releases/tag/v1.0.3) | 2026-10-17 | [OpTask-Setup-1.0.3.exe](https://github.com/tapatchUSA/OpTask/releases/download/v1.0.3/OpTask-Setup-1.0.3.exe) | [0 / 70](https://www.virustotal.com/gui/file/5a4dea60a6607af9ab91aa748c0437c4b0b4981018dfea352992779d358fd4de/detection) | `5a4dea60a6607af9…` |
@@ -84,11 +83,11 @@ scoop install tapatch/optask
 
 ## Security
 
-Every installer is scanned on VirusTotal before release. OpTask 1.0.5: **1 / 71** engines flag it · [view report](https://www.virustotal.com/gui/file/f183be630c5f6be14b6687e836cb2c3523875b40c4e6c0d543ac71952cf18773/detection)
+Every installer is scanned on VirusTotal before release. OpTask 1.0.6: **1 / 71** engines flag it · [view report](https://www.virustotal.com/gui/file/f73e315c93e012c6c615c22edd50df4831739a06c6ac96965f72ab92a518d0c1/detection)
 
 **SHA-256**
 ```
-f183be630c5f6be14b6687e836cb2c3523875b40c4e6c0d543ac71952cf18773
+f73e315c93e012c6c615c22edd50df4831739a06c6ac96965f72ab92a518d0c1
 ```
 
 ## Built with
