@@ -19,8 +19,6 @@
 
 OpTask is a modern Windows task manager and system monitor. A virtualised process list groups apps the way Task Manager does, with slim live meters, one-click end-task, priority control, and a shield on anything that needs admin to kill. Performance graphs cover CPU, every logical core, memory, GPU (any vendor), disk, and network. Insights ranks your real long-term resource hogs by integrated CPU-time, peak memory, and disk I/O — not headline percentages — and a roughly 30-check System Health scan reads uptime, storage, thermals, security (Defender, firewall, UAC, Secure Boot, TPM, BitLocker), drivers, and more. A full-screen Disk Scanner finds what's eating your space, and Idle Tasks auto-closes apps you choose once you step away. Five themes plus a custom editor. Zero network, zero telemetry — everything runs locally.
 
-[![Watch on YouTube](https://img.youtube.com/vi/oX-WQSwtvMU/hqdefault.jpg)](https://www.youtube.com/watch?v=oX-WQSwtvMU)
-
 ## Features
 
 A full system monitor in one tight binary. Here are the highlights.
@@ -77,7 +75,7 @@ scoop install tapatch/optask
 
 | Version | Released | Installer | VirusTotal | SHA-256 |
 |---|---|---|---|---|
-| [1.0.5](https://github.com/tapatchUSA/OpTask/releases/tag/v1.0.5) | 2026-11-04 | [OpTask-Setup-1.0.5.exe](https://github.com/tapatchUSA/OpTask/releases/download/v1.0.5/OpTask-Setup-1.0.5.exe) | [1 / 71](https://www.virustotal.com/gui/file/f183be630c5f6be14b6687e836cb2c3523875b40c4e6c0d543ac71952cf18773/detection) | `f183be630c5f6be1…` |
+| [1.0.5](https://github.com/tapatchUSA/OpTask/releases/tag/v1.0.5) | 2026-11-05 | [OpTask-Setup-1.0.5.exe](https://github.com/tapatchUSA/OpTask/releases/download/v1.0.5/OpTask-Setup-1.0.5.exe) | [1 / 71](https://www.virustotal.com/gui/file/f183be630c5f6be14b6687e836cb2c3523875b40c4e6c0d543ac71952cf18773/detection) | `f183be630c5f6be1…` |
 | [1.0.4](https://github.com/tapatchUSA/OpTask/releases/tag/v1.0.4) | 2026-10-18 | [OpTask-Setup-1.0.4.exe](https://github.com/tapatchUSA/OpTask/releases/download/v1.0.4/OpTask-Setup-1.0.4.exe) | [0 / 70](https://www.virustotal.com/gui/file/bf67527b4e8a8564e24e07928210c1e9379766bf1688a0b495bc935258bf7e79/detection) | `bf67527b4e8a8564…` |
 | [1.0.3](https://github.com/tapatchUSA/OpTask/releases/tag/v1.0.3) | 2026-10-17 | [OpTask-Setup-1.0.3.exe](https://github.com/tapatchUSA/OpTask/releases/download/v1.0.3/OpTask-Setup-1.0.3.exe) | [0 / 70](https://www.virustotal.com/gui/file/5a4dea60a6607af9ab91aa748c0437c4b0b4981018dfea352992779d358fd4de/detection) | `5a4dea60a6607af9…` |
 | [1.0.2](https://github.com/tapatchUSA/OpTask/releases/tag/v1.0.2) | 2026-10-01 | [OpTask-Setup-1.0.2.exe](https://github.com/tapatchUSA/OpTask/releases/download/v1.0.2/OpTask-Setup-1.0.2.exe) | [1 / 71](https://www.virustotal.com/gui/file/6fe4d5f37e753263c247d1f89b518de22fef67c5732fd17ac57971d6707e8665/detection) | `6fe4d5f37e753263…` |
