@@ -19,6 +19,8 @@
 
 OpTask is a modern Windows task manager and system monitor. A virtualised process list groups apps the way Task Manager does, with slim live meters, one-click end-task, priority control, and a shield on anything that needs admin to kill. Performance graphs cover CPU, every logical core, memory, GPU (any vendor), disk, and network. Insights ranks your real long-term resource hogs by integrated CPU-time, peak memory, and disk I/O — not headline percentages — and a roughly 30-check System Health scan reads uptime, storage, thermals, security (Defender, firewall, UAC, Secure Boot, TPM, BitLocker), drivers, and more. A full-screen Disk Scanner finds what's eating your space, and Idle Tasks auto-closes apps you choose once you step away. Five themes plus a custom editor. Zero network, zero telemetry — everything runs locally.
 
+[![Watch on YouTube](https://img.youtube.com/vi/2OYFIl4xagw/hqdefault.jpg)](https://www.youtube.com/watch?v=2OYFIl4xagw)
+
 ## Features
 
 A full system monitor in one tight binary. Here are the highlights.
